@@ -1,0 +1,45 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Signing & secrets — never commit these
+*.keystore
+*.jks
+*.p12
+*.pem
+google-services.json
+secrets.properties
+signing.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Android profiling
+*.hprof
+
+# NDK / native
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/

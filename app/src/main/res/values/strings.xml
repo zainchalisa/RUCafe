@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Rutgers Cafe</string>
+    <string-array name="donutItemNames">
+        <item>Chocolate Yeast Donut</item>
+        <item>Vanilla Yeast Donut</item>
+        <item>Jelly Yeast Donut</item>
+        <item>Sugar Yeast Donut</item>
+        <item>Glazed Yeast Donut</item>
+        <item>Maple Iced Yeast Donut</item>
+        <item>Boston Creme Cake Donut</item>
+        <item>Vanilla Cake Donut</item>
+        <item>Strawberry Cake Donut</item>
+        <item>Chocolate Donut Holes</item>
+        <item>Glazed Donut Holes</item>
+        <item>Blueberry Donut Holes</item>
+    </string-array>
+    <integer-array name="quantity">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </integer-array>
+
+</resources>
